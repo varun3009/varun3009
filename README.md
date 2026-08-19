@@ -128,7 +128,6 @@ Master of Science in Computer Science
 
 ## 🤝 Let's Connect
 
-- 🌐 [Portfolio](https://varun3009.github.io)
 - 💻 [GitHub](https://github.com/varun3009)
 - 📍 Buffalo, NY
 
